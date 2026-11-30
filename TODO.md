@@ -15,6 +15,7 @@ De site is live (maskindoktorerna.se). Controle: `npm run build && npm run check
 - [x] LinkedIn: profiel en bedrijfspagina Maskindoktorerna
 - [x] Google Bedrijfsprofiel aangemaakt (account freek@broers.se)
 - [x] S5-case geschrapt (niet nodig, besluit Freek 30-11-2026)
+- [x] Juridische naam blijft "Factory Freaks (enskild firma, Freek Broers)" (`legalName`, Allmänna villkor); naam bij Bolagsverket voorlopig niet wijzigen (besluit Freek 30-11-2026)
 
 ## Wacht op anderen
 - [ ] Mike: DKIM, twee CNAME-records (selector1 en selector2) in Cloudflare. Daarna DKIM aanzetten in security.microsoft.com/dkimv2.
@@ -23,7 +24,6 @@ De site is live (maskindoktorerna.se). Controle: `npm run build && npm run check
 - [ ] Freek: verificatievideo Google Bedrijfsprofiel.
 
 ## Nog te doen
-- [ ] Bedrijfsnaam: site toont "Factory Freaks (enskild firma, Freek Broers)" in de instellingen (`legalName`) en in Allmänna villkor. Aanpassen zodra de naam bij Bolagsverket Maskindoktorerna is.
 - [ ] Google Search Console: domeinproperty maskindoktorerna.se, sitemap `https://maskindoktorerna.se/sitemap-index.xml` indienen. Daarna Bing Webmaster Tools importeren uit Search Console.
 - [ ] Zweedse teksten laten nakijken door een moedertaalspreker; daarna `review` leegmaken (63 bestanden).
 - [ ] Allmänna villkor enligt svensk rätt (nu een tussentekst: offerte en orderbevestiging gelden).
