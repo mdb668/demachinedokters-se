@@ -1,6 +1,6 @@
 # Livegang maskindoktorerna.se
 
-Besluit Mike, 24-11-2026: de site gaat live op **maskindoktorerna.se** (niet demachinedokters.se). In de repo is gedaan: `PREVIEW = false`, `public/CNAME` met `maskindoktorerna.se`, CMS-URL's omgezet, TODO-tekst van de villkor-pagina vervangen door een nette tussentekst, contactformulier verborgen zolang er geen Web3Forms-key is, vermelding van het Nederlandse moederbedrijf (MDB B.V.) in footer en op Företagsuppgifter, schrijfronde over alle teksten.
+Besluit Mike, 24-11-2026: de site gaat live op **maskindoktorerna.se** (niet demachinedokters.se). In de repo is gedaan: `PREVIEW = false`, `public/CNAME` met `maskindoktorerna.se`, CMS-URL's omgezet, TODO-tekst van de villkor-pagina vervangen door een nette tussentekst, contactformulier verborgen zolang er geen Web3Forms-key is, vermelding van het Nederlandse moederbedrijf (De Machinedokters, zonder MDB B.V. te noemen) in footer en op Företagsuppgifter, schrijfronde over alle teksten.
 
 ## Gedaan
 - [x] GitHub Pages: custom domain `maskindoktorerna.se`, HTTPS.
