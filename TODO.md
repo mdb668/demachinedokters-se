@@ -18,6 +18,7 @@ De site is live (maskindoktorerna.se). Controle: `npm run build && npm run check
 - [x] Bing Webmaster Tools: geïmporteerd uit Search Console (freek@broers.se), sitemap gelezen 02-12-2026
 - [x] LinkedIn-bedrijfspagina in footer en sameAs (sv en en) en in het Google-bedrijfsprofiel, 02-12-2026
 - [x] Mail: DKIM aan (02-12-2026), DMARC `p=none` met rapporten naar info@; TXT `3|welcome` op www bestond niet meer
+- [x] Allmänna villkor versie 1.0 (sv en en), gebaseerd op NL-voorwaarden, aangepast aan Zweeds recht; geen garantie op reparaties (02-12-2026). Werkafspraak: bij spoedklus vooraf kort bericht met link naar de voorwaarden
 - [x] S5-case geschrapt (niet nodig, besluit Freek 30-11-2026)
 - [x] Juridische naam blijft "Factory Freaks (enskild firma, Freek Broers)" (`legalName`, Allmänna villkor); naam bij Bolagsverket voorlopig niet wijzigen (besluit Freek 30-11-2026)
 
@@ -26,7 +27,9 @@ De site is live (maskindoktorerna.se). Controle: `npm run build && npm run check
 
 ## Nog te doen
 - [ ] Zweedse teksten laten nakijken door een moedertaalspreker; daarna `review` leegmaken (63 bestanden).
-- [ ] Allmänna villkor enligt svensk rätt (nu een tussentekst: offerte en orderbevestiging gelden).
+- [ ] Allmänna villkor: laten nakijken door een Zweedse jurist (versie 1.0 staat online sinds 02-12-2026).
+- [ ] Overeenkomst voor freelancers en het NL-team als onderaannemer: zelfde afspraken als richting klant (aansprakelijkheid, verzekering, garantie, geheimhouding).
+- [ ] Verzekering nakijken: aansprakelijkheid incl. schade aan het object waaraan gewerkt wordt en zuivere vermogensschade (productieverlies).
 
 ## Inhoud ter bevestiging (overgenomen van de NL-site)
 - [x] Felanalys: "eerst weer draaien, daarna de oorzaak" klopt; geen garantie op snelheid, wel ons best doen (FAQ 3 en 10 aangepast, 02-12-2026)
