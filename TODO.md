@@ -32,7 +32,7 @@ De site is live (maskindoktorerna.se). Controle: `npm run build && npm run check
 - [x] Felanalys: "eerst weer draaien, daarna de oorzaak" klopt; geen garantie op snelheid, wel ons best doen (FAQ 3 en 10 aangepast, 02-12-2026)
 - [x] Eerste bezoek gratis bij verkoop of korte analyse (specialmaskiner); storing/reparatie betaald (retrofit-FAQ). Klopt al zo (02-12-2026)
 - [x] Specialmaskiner: bouwen en testen "in onze eigen werkplaats" klopt, ook in Zweden; locatie niet noemen (al zo op de site, 02-12-2026)
-- [ ] Retrofit: "eerst één dag repareren, verrekend bij een grotere upgrade".
+- [x] Retrofit: "eerst één dag repareren, verrekend bij een grotere upgrade" klopt (02-12-2026)
 - [ ] Stöd till underhållsavdelningen: "minimaal zo'n 300 uur, drie dagen per week gedurende drie maanden".
 - [ ] Robotisering: specificaties cobot-palletiseerder en "TÜV-godkänd".
 - [ ] Vanliga frågor 19: "10 tot 50% betere uptime"; vraag 21: partners in de metaalbewerking.
