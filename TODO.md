@@ -37,7 +37,7 @@ De site is live (maskindoktorerna.se). Controle: `npm run build && npm run check
 - [x] Robotisering: specificaties cobot-palletiseerder en "TÜV-godkänd". Klopt: inkoop via NL, plaatsing in Zweden (02-12-2026)
 - [x] Vanliga frågor 19: "10 tot 50% betere uptime"; vraag 21: partners in de metaalbewerking. Klopt (02-12-2026)
 - [x] Homepage: voorbeelden met Coca-Cola en het voedingsbedrijf. Blijft staan: klanten van Reboow uit de tijd dat Freek mede-eigenaar was (02-12-2026)
-- [ ] Hero-video en foto's komen van de Nederlandse site; eigen beeld als dat er is.
+- [ ] Hero-video: krijgt nog een update (Freek). Foto's van NL-site blijven voorlopig staan (02-12-2026)
 
 ## Optioneel
 - [ ] demachinedokters.se en demachinedokters.eu doorsturen naar maskindoktorerna.se (zie LIVEGANG.md stap 4).
