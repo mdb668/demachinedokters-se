@@ -34,7 +34,7 @@ De site is live (maskindoktorerna.se). Controle: `npm run build && npm run check
 - [x] Specialmaskiner: bouwen en testen "in onze eigen werkplaats" klopt, ook in Zweden; locatie niet noemen (al zo op de site, 02-12-2026)
 - [x] Retrofit: "eerst één dag repareren, verrekend bij een grotere upgrade" klopt (02-12-2026)
 - [x] Stöd till underhållsavdelningen: "minimaal zo'n 300 uur, drie dagen per week gedurende drie maanden". Klopt (02-12-2026)
-- [ ] Robotisering: specificaties cobot-palletiseerder en "TÜV-godkänd".
+- [x] Robotisering: specificaties cobot-palletiseerder en "TÜV-godkänd". Klopt: inkoop via NL, plaatsing in Zweden (02-12-2026)
 - [ ] Vanliga frågor 19: "10 tot 50% betere uptime"; vraag 21: partners in de metaalbewerking.
 - [ ] Homepage: voorbeelden met Coca-Cola en het voedingsbedrijf.
 - [ ] Hero-video en foto's komen van de Nederlandse site; eigen beeld als dat er is.
