@@ -7,7 +7,7 @@
   "phoneLink": "tel:+46706100591",
   "formKey": "e5a21279-7b01-4bae-a76c-bd0e7b0a4382",
   "formBlacklist": "seo, backlink, backlinks, linkbuilding, link building, guest post, crypto, bitcoin, casino, viagra, forex, porn, google ranking, first page of google, web design services, website redesign, virtual assistant, outsourcing services, telegram",
-  "socials": [],
+  "socials": [{ "platform": "linkedin", "url": "https://www.linkedin.com/company/maskindoktorerna/" }],
   "logoSubtitle": "Machine service & automation",
   "tagline": "Faster. Better. Forward.",
   "seoTitle": "Maskindoktorerna | Machine service & automation in Sweden",

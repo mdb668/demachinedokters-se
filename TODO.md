@@ -16,6 +16,7 @@ De site is live (maskindoktorerna.se). Controle: `npm run build && npm run check
 - [x] Google Bedrijfsprofiel aangemaakt (account freek@broers.se)
 - [x] Google Search Console: property https://maskindoktorerna.se/ op freek@broers.se, geverifieerd met `public/googleb338d1c4efdd5ad5.html` (niet verwijderen); sitemap ingediend en gelezen (64 pagina's)
 - [x] Bing Webmaster Tools: geïmporteerd uit Search Console (freek@broers.se), sitemap gelezen 02-12-2026
+- [x] LinkedIn-bedrijfspagina in footer en sameAs (sv en en) en in het Google-bedrijfsprofiel, 02-12-2026
 - [x] S5-case geschrapt (niet nodig, besluit Freek 30-11-2026)
 - [x] Juridische naam blijft "Factory Freaks (enskild firma, Freek Broers)" (`legalName`, Allmänna villkor); naam bij Bolagsverket voorlopig niet wijzigen (besluit Freek 30-11-2026)
 
@@ -42,5 +43,4 @@ De site is live (maskindoktorerna.se). Controle: `npm run build && npm run check
 ## Optioneel
 - [ ] demachinedokters.se en demachinedokters.eu doorsturen naar maskindoktorerna.se (zie LIVEGANG.md stap 4).
 - [ ] Bezoekersstatistieken (eigen token, daarna integritetspolicy bijwerken).
-- [ ] Social media in de instellingen: LinkedIn-bedrijfspagina toevoegen; LinkedIn ook koppelen in het Google-profiel.
 - [ ] Wekelijkse AI-check als pull request.
