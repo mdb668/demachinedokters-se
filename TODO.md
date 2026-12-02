@@ -15,6 +15,7 @@ De site is live (maskindoktorerna.se). Controle: `npm run build && npm run check
 - [x] LinkedIn: profiel en bedrijfspagina Maskindoktorerna
 - [x] Google Bedrijfsprofiel aangemaakt (account freek@broers.se)
 - [x] Google Search Console: property https://maskindoktorerna.se/ op freek@broers.se, geverifieerd met `public/googleb338d1c4efdd5ad5.html` (niet verwijderen); sitemap ingediend en gelezen (64 pagina's)
+- [x] Bing Webmaster Tools: geïmporteerd uit Search Console (freek@broers.se), sitemap gelezen 02-12-2026
 - [x] S5-case geschrapt (niet nodig, besluit Freek 30-11-2026)
 - [x] Juridische naam blijft "Factory Freaks (enskild firma, Freek Broers)" (`legalName`, Allmänna villkor); naam bij Bolagsverket voorlopig niet wijzigen (besluit Freek 30-11-2026)
 
@@ -25,7 +26,6 @@ De site is live (maskindoktorerna.se). Controle: `npm run build && npm run check
 - [ ] Freek: verificatievideo Google Bedrijfsprofiel.
 
 ## Nog te doen
-- [ ] Bing Webmaster Tools: importeren uit Google Search Console.
 - [ ] Zweedse teksten laten nakijken door een moedertaalspreker; daarna `review` leegmaken (63 bestanden).
 - [ ] Allmänna villkor enligt svensk rätt (nu een tussentekst: offerte en orderbevestiging gelden).
 
