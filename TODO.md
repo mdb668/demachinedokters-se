@@ -29,7 +29,7 @@ De site is live (maskindoktorerna.se). Controle: `npm run build && npm run check
 - [ ] Allmänna villkor enligt svensk rätt (nu een tussentekst: offerte en orderbevestiging gelden).
 
 ## Inhoud ter bevestiging (overgenomen van de NL-site)
-- [ ] Felanalys: storingsdienst ("eerst weer draaien, daarna de oorzaak"). Geldt dat ook in Zweden?
+- [x] Felanalys: "eerst weer draaien, daarna de oorzaak" klopt; geen garantie op snelheid, wel ons best doen (FAQ 3 en 10 aangepast, 02-12-2026)
 - [ ] Specialmaskiner: "eerste bezoek gratis" en "bouwen en testen in onze eigen werkplaats" (die staat in Nederland).
 - [ ] Retrofit: "eerst één dag repareren, verrekend bij een grotere upgrade".
 - [ ] Stöd till underhållsavdelningen: "minimaal zo'n 300 uur, drie dagen per week gedurende drie maanden".
