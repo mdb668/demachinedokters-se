@@ -36,7 +36,7 @@ De site is live (maskindoktorerna.se). Controle: `npm run build && npm run check
 - [x] Stöd till underhållsavdelningen: "minimaal zo'n 300 uur, drie dagen per week gedurende drie maanden". Klopt (02-12-2026)
 - [x] Robotisering: specificaties cobot-palletiseerder en "TÜV-godkänd". Klopt: inkoop via NL, plaatsing in Zweden (02-12-2026)
 - [x] Vanliga frågor 19: "10 tot 50% betere uptime"; vraag 21: partners in de metaalbewerking. Klopt (02-12-2026)
-- [ ] Homepage: voorbeelden met Coca-Cola en het voedingsbedrijf.
+- [x] Homepage: voorbeelden met Coca-Cola en het voedingsbedrijf. Blijft staan: klanten van Reboow uit de tijd dat Freek mede-eigenaar was (02-12-2026)
 - [ ] Hero-video en foto's komen van de Nederlandse site; eigen beeld als dat er is.
 
 ## Optioneel
