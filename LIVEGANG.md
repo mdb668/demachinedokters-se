@@ -10,7 +10,6 @@ Besluit Mike, 24-11-2026: de site gaat live op **maskindoktorerna.se** (niet dem
 
 ## Na livegang nog open
 Actuele lijst: [TODO.md](TODO.md). Kort:
-- DKIM en DMARC voor de mail (Mike).
 - Google Search Console en Bing Webmaster Tools (stap 5 hieronder).
 - Allmänna villkor enligt svensk rätt (Zweedse jurist).
 - Zweedse teksten laten nakijken door een moedertaalspreker; daarna `review` leegmaken.
