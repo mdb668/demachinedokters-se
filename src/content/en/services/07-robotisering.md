@@ -57,6 +57,8 @@ Price for turnkey installation with a standard pick point: from about **SEK 460,
 
 Delivery time for the turnkey palletiser: within **about two months**. [Request one](/en/contact/).
 
+Everything about the palletiser, including common questions, is on the page [Cobot palletiser for boxes](/en/services/cobot-palletiser/).
+
 ## Robot or cobot? The biggest misconception
 
 A cobot looks like the safe choice: it is slower and safe to touch. Out of the box, that is true. But what is in that cobot's hand, and what is it picking up?
