@@ -58,6 +58,8 @@ Pris för nyckelfärdig installation med standardiserad plockposition: från cir
 
 Leveranstid för den nyckelfärdiga palleteraren: inom **cirka två månader**. [Skicka en förfrågan](/kontakt/).
 
+Allt om palleteraren, med vanliga frågor, finns på sidan [Cobotpalleterare för kartonger](/tjanster/cobotpalleterare/).
+
 ## Robot eller cobot? Den största missuppfattningen
 
 En cobot ser ut som det säkra valet: den är långsammare och säker att röra vid. I grundutförande stämmer det. Men vad sitter i cobotens hand, och vad plockar den upp?

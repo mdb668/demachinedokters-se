@@ -36,6 +36,7 @@ const nlServiceSlugs: Record<string, string> = {
   '06-retrofit': 'retrofit',
   '07-robotisering': 'robotisering',
   '08-technische-dienst-ondersteunen': 'technische-dienst-ondersteunen',
+  '10-cobot-palletiseerder': 'cobot-palletiseerder',
 };
 
 export const path = (lang: Lang, key: RouteKey) => routes[key][lang];
