@@ -6,7 +6,7 @@ seoDescription: "Terms and conditions of Maskindoktorerna in Sweden: quotations,
 
 Maskindoktorerna is run by Factory Freaks (sole proprietorship, Freek Broers), company registration number 910317-6179, Kärvingeborn 11, 712 95 Grythyttan, Sweden. Approved for F-tax. In these terms we are called “we” and the party engaging us “the customer”.
 
-Version 1.1, valid from @@DATE@@. Replaces version 1.0.
+Version 1.1, valid from 16 December 2026. Replaces version 1.0.
 
 ## 1. Scope
 

@@ -7,7 +7,7 @@ seoDescription: "Allmänna villkor för Maskindoktorerna i Sverige: anbud, prise
 
 Maskindoktorerna drivs av Factory Freaks (enskild firma, Freek Broers), organisationsnummer 910317-6179, Kärvingeborn 11, 712 95 Grythyttan. Godkänd för F-skatt. I villkoren kallas vi ”vi” och den som anlitar oss ”kunden”.
 
-Version 1.1, gäller från den @@DATUM@@. Ersätter version 1.0.
+Version 1.1, gäller från den 16 december 2026. Ersätter version 1.0.
 
 ## 1. Tillämpning
 
