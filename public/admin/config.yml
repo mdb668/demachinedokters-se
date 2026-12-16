@@ -417,6 +417,29 @@ x-fields:
     - { name: order, label: "Volgorde", widget: number, value_type: int }
     - { name: body, label: "Antwoord", widget: markdown }
 
+  kunskapPage: &kunskapPage_fields
+    - *review
+    - { name: seoTitle, label: "SEO-titel", widget: string }
+    - { name: seoDescription, label: "SEO-omschrijving", widget: text }
+    - { name: title, label: "Titel", widget: string }
+    - { name: subtitle, label: "Ondertitel", widget: string, required: false }
+    - { name: intro, label: "Inleiding", widget: text }
+    - { name: emptyText, label: "Tekst zolang er nog geen artikelen zijn", widget: text }
+    - { name: readMore, label: "Linktekst 'lees het artikel'", widget: string }
+    - { name: updatedLabel, label: "Tekst voor de datum ('Senast uppdaterad')", widget: string }
+
+  kunskap: &kunskap_fields
+    - *review
+    - { name: published, label: "Gepubliceerd", widget: boolean, default: false, hint: "Uit = concept, niet zichtbaar op de site." }
+    - { name: title, label: "Titel (h1)", widget: string }
+    - { name: slug, label: "URL-naam", widget: string, hint: "Niet wijzigen na publicatie." }
+    - { name: seoTitle, label: "SEO-titel", widget: string, required: false }
+    - { name: seoDescription, label: "SEO-omschrijving", widget: text }
+    - { name: intro, label: "Inleiding (bovenaan, **vet** mag)", widget: text }
+    - { name: datePublished, label: "Eerste publicatie", widget: datetime, time_format: false, format: "YYYY-MM-DD", required: false, hint: "Leeg = gelijk aan 'Laatst bijgewerkt'." }
+    - { name: updated, label: "Laatst bijgewerkt", widget: datetime, time_format: false, format: "YYYY-MM-DD", hint: "Aanpassen bij elke inhoudelijke wijziging." }
+    - { name: body, label: "Tekst", widget: markdown }
+
   legal: &legal_fields
     - *review
     - { name: title, label: "Titel", widget: string }
@@ -443,6 +466,7 @@ collections:
       - { name: cases, label: "Case (overzicht)", file: src/content/sv/pages/cases.json, fields: *casesPage_fields }
       - { name: regions, label: "Verksamhetsområde (overzicht)", file: src/content/sv/pages/regions.json, fields: *regionsPage_fields }
       - { name: faq, label: "Vanliga frågor (pagina)", file: src/content/sv/pages/faq.json, fields: *faqPage_fields }
+      - { name: kunskap, label: "Kunskap (overzicht)", file: src/content/sv/pages/kunskap.json, fields: *kunskapPage_fields }
       - { name: about, label: "Om oss", file: src/content/sv/pages/about.json, fields: *aboutPage_fields }
       - { name: contact, label: "Kontakt", file: src/content/sv/pages/contact.json, fields: *contactPage_fields }
       - { name: company, label: "Företagsuppgifter", file: src/content/sv/pages/company.json, fields: *companyPage_fields }
@@ -451,6 +475,7 @@ collections:
   - { name: sv_cases, label: "🇸🇪 Cases", label_singular: "Case", folder: src/content/sv/cases, create: true, summary: "{{title}}", sortable_fields: [order], editor: { preview: false }, fields: *case_fields }
   - { name: sv_faq, label: "🇸🇪 Veelgestelde vragen", label_singular: "Vraag", folder: src/content/sv/faq, create: true, slug: "{{fields.order}}", summary: "{{order}}. {{question}}", sortable_fields: [order], editor: { preview: false }, fields: *faq_fields }
   - { name: sv_team, label: "🇸🇪 Team", label_singular: "Teamlid", identifier_field: name, folder: src/content/sv/team, extension: json, format: json, create: true, summary: "{{name}}", sortable_fields: [order], editor: { preview: false }, fields: *team_fields }
+  - { name: sv_kunskap, label: "🇸🇪 Kunskap (artikelen)", label_singular: "Artikel", folder: src/content/sv/kunskap, create: true, summary: "{{title}}", sortable_fields: [updated, title], editor: { preview: false }, fields: *kunskap_fields }
   - { name: sv_legal, label: "🇸🇪 Juridische pagina's", folder: src/content/sv/legal, create: false, delete: false, summary: "{{title}}", editor: { preview: false }, fields: *legal_fields }
 
   # ═════════════ 🇬🇧 ENGELS (/en/) ═════════════
@@ -470,6 +495,7 @@ collections:
       - { name: cases, label: "Cases (overzicht)", file: src/content/en/pages/cases.json, fields: *casesPage_fields }
       - { name: regions, label: "Service area (overzicht)", file: src/content/en/pages/regions.json, fields: *regionsPage_fields }
       - { name: faq, label: "FAQ (pagina)", file: src/content/en/pages/faq.json, fields: *faqPage_fields }
+      - { name: kunskap, label: "Knowledge (overzicht)", file: src/content/en/pages/kunskap.json, fields: *kunskapPage_fields }
       - { name: about, label: "About", file: src/content/en/pages/about.json, fields: *aboutPage_fields }
       - { name: contact, label: "Contact", file: src/content/en/pages/contact.json, fields: *contactPage_fields }
       - { name: company, label: "Company details", file: src/content/en/pages/company.json, fields: *companyPage_fields }
@@ -478,4 +504,5 @@ collections:
   - { name: en_cases, label: "🇬🇧 Cases", label_singular: "Case", folder: src/content/en/cases, create: true, summary: "{{title}}", sortable_fields: [order], editor: { preview: false }, fields: *case_fields }
   - { name: en_faq, label: "🇬🇧 Veelgestelde vragen", label_singular: "Vraag", folder: src/content/en/faq, create: true, slug: "{{fields.order}}", summary: "{{order}}. {{question}}", sortable_fields: [order], editor: { preview: false }, fields: *faq_fields }
   - { name: en_team, label: "🇬🇧 Team", label_singular: "Teamlid", identifier_field: name, folder: src/content/en/team, extension: json, format: json, create: true, summary: "{{name}}", sortable_fields: [order], editor: { preview: false }, fields: *team_fields }
+  - { name: en_kunskap, label: "🇬🇧 Kunskap (artikelen)", label_singular: "Artikel", folder: src/content/en/kunskap, create: true, summary: "{{title}}", sortable_fields: [updated, title], editor: { preview: false }, fields: *kunskap_fields }
   - { name: en_legal, label: "🇬🇧 Juridische pagina's", folder: src/content/en/legal, create: false, delete: false, summary: "{{title}}", editor: { preview: false }, fields: *legal_fields }

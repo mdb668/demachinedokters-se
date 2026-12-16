@@ -13,6 +13,7 @@ export const routes = {
   cases: { sv: '/case/', en: '/en/cases/' },
   regions: { sv: '/omraden/', en: '/en/areas/' },
   faq: { sv: '/vanliga-fragor/', en: '/en/faq/' },
+  kunskap: { sv: '/kunskap/', en: '/en/knowledge/' },
   about: { sv: '/om-oss/', en: '/en/about/' },
   contact: { sv: '/kontakt/', en: '/en/contact/' },
   thanks: { sv: '/tack/', en: '/en/thank-you/' },
@@ -70,11 +71,19 @@ export const slugOf = (e: any): string => e.data.slug ?? fileKey(e).replace(/^\d
 export const servicePath = (lang: Lang, e: any) => `${routes.services[lang]}${slugOf(e)}/`;
 export const casePath = (lang: Lang, e: any) => `${routes.cases[lang]}${slugOf(e)}/`;
 export const regionPath = (lang: Lang, e: any) => `${routes.regions[lang]}${slugOf(e)}/`;
+export const kunskapPath = (lang: Lang, e: any) => `${routes.kunskap[lang]}${slugOf(e)}/`;
+/** Alleen gepubliceerde kennisartikelen komen op de site. */
+export const isPublished = (e: any) => e.data.published;
+/** Datum als "16 december 2026" / "16 December 2026". */
+export const formatDate = (lang: Lang, d: Date) =>
+  d.toLocaleDateString(lang === 'sv' ? 'sv-SE' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+/** Datum als JJJJ-MM-DD (voor JSON-LD en <time>). */
+export const isoDate = (d: Date) => d.toISOString().slice(0, 10);
 
 /** Paden van dezelfde inhoud in alle talen, gekoppeld op bestandsnaam. */
-export async function alternatesFor(name: 'services' | 'cases' | 'regions', e: any, filter?: (x: any) => boolean) {
+export async function alternatesFor(name: 'services' | 'cases' | 'regions' | 'kunskap', e: any, filter?: (x: any) => boolean) {
   const key = fileKey(e);
-  const make = { services: servicePath, cases: casePath, regions: regionPath }[name];
+  const make = { services: servicePath, cases: casePath, regions: regionPath, kunskap: kunskapPath }[name];
   const out: Partial<Record<Lang, string>> = {};
   for (const l of LANGS) {
     const match = (await coll(l, name, filter)).find((x) => fileKey(x) === key);

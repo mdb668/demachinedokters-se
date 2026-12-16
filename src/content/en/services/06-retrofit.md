@@ -47,3 +47,5 @@ We regularly get the question: *"My machine has stopped working, can you repair 
 4. **A plan and a quotation.** For a targeted repair, new controls or a complete retrofit. You normally receive the plan and quotation within a week of the visit.
 
 You pay for the repair day. If you then choose a major upgrade with us, **we deduct that day from the quotation**.
+
+Read more: [Machinery Regulation 2027, the main differences](/en/knowledge/machinery-regulation-2027/)

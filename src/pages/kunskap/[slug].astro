@@ -1,0 +1,8 @@
+---
+import View from '../../views/KunskapArticle.astro';
+import { coll, slugOf, isPublished } from '../../lib/i18n';
+export async function getStaticPaths() {
+  return (await coll('sv', 'kunskap', isPublished)).map((e) => ({ params: { slug: slugOf(e) }, props: { e } }));
+}
+---
+<View lang="sv" article={Astro.props.e} />
