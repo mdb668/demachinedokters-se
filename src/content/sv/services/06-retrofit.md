@@ -48,3 +48,5 @@ Vi får ofta frågan: *"Min maskin fungerar inte längre, kan ni laga den eller 
 4. **En plan och en offert.** För en riktad reparation, ett nytt styrsystem eller en komplett retrofit. Planen och offerten får du normalt inom en vecka efter besöket.
 
 Reparationsdagen betalar du för. Väljer du sedan en större uppgradering hos oss, **drar vi av den dagen i offerten**.
+
+Läs mer: [Maskinförordningen 2027, de största skillnaderna](/kunskap/maskinforordningen-2027/)

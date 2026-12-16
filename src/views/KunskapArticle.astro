@@ -1,0 +1,44 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { render } from 'astro:content';
+import { siteOf, uiOf, pageOf, path, abs, kunskapPath, alternatesFor, isPublished, formatDate, isoDate, type Lang } from '../lib/i18n';
+interface Props { lang: Lang; article: any }
+const { lang, article } = Astro.props;
+const site = await siteOf(lang);
+const ui = await uiOf(lang);
+const p = await pageOf(lang, 'kunskap');
+const d = article.data;
+const { Content } = await render(article);
+const here = kunskapPath(lang, article);
+const title = d.seoTitle || `${d.title} | ${site.siteName}`;
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.seoDescription,
+    datePublished: isoDate(d.datePublished ?? d.updated), dateModified: isoDate(d.updated),
+    author: { '@type': 'Person', name: site.contactPerson?.name ?? site.siteName, url: abs(path(lang, 'about')) },
+    publisher: { '@id': `${abs('/')}#organization` },
+    image: abs(site.ogImage ?? '/images/fotos/hero-poster.jpg'),
+    mainEntityOfPage: abs(here), url: abs(here), inLanguage: lang },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: ui.home, item: abs(path(lang, 'home')) },
+    { '@type': 'ListItem', position: 2, name: p.title, item: abs(path(lang, 'kunskap')) },
+    { '@type': 'ListItem', position: 3, name: d.title, item: abs(here) },
+  ] },
+];
+---
+<Base lang={lang} title={title} description={d.seoDescription} type="article" jsonLd={ld} alt={await alternatesFor('kunskap', article, isPublished)}>
+  <PageHero title={d.title} intro={d.intro}>
+    <nav class="crumbs" aria-label={ui.breadcrumb}><a href={path(lang, 'home')}>{ui.home}</a> › <a href={path(lang, 'kunskap')}>{p.title}</a> › <span>{d.title}</span></nav>
+    <p class="updated">{p.updatedLabel} <time datetime={isoDate(d.updated)}>{formatDate(lang, d.updated)}</time></p>
+  </PageHero>
+  <section class="section-sm">
+    <div class="container-narrow prose article"><Content /></div>
+  </section>
+  <CtaBand lang={lang} />
+</Base>
+<style>
+  .crumbs { font-size: 0.9rem; color: var(--muted); margin-top: 8px; }
+  .updated { font-size: 0.9rem; color: var(--muted); margin: 6px 0 0; }
+  .article :global(h2) { font-size: 1.35rem; }
+</style>
