@@ -1,5 +1,4 @@
 ---
-review: "sv-native-check-nodig"
 title: "WVS"
 slug: "wvs"
 subtitle: "Unika problem kräver unika lösningar"

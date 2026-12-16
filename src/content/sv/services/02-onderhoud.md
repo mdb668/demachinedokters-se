@@ -13,7 +13,6 @@ seoTitle: "Felanalys av maskiner och linjer | Maskindoktorerna"
 seoDescription: "Felanalys för felet som hela tiden kommer tillbaka. Vi hittar den verkliga orsaken i mekanik, el eller styrsystem. Märkesoberoende."
 ctaTitle: "Ett fel som hela tiden kommer tillbaka?"
 ctaText: "Hör av dig och boka en felanalys, så letar vi upp den verkliga orsaken tillsammans."
-review: "sv-native-check-nodig"
 faq:
   - question: "Vad är en felanalys?"
     answer: "En felanalys handlar framför allt om varför något gick sönder. Vi samlar in störningsdata, maskindata och operatörernas erfarenheter, gör kompletterande mätningar där det behövs och ringar in orsaken. Lösningen väljer vi först när orsaken är fastställd."

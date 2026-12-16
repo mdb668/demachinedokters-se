@@ -1,5 +1,4 @@
 ---
-review: "sv-native-check-nodig"
 title: "Maskinservice & automation i Värmland"
 slug: "varmland"
 name: "Värmland"

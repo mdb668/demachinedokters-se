@@ -11,7 +11,6 @@ seoTitle: "Utbildning för operatörer och tekniker | Maskindoktorerna"
 seoDescription: "Praktiska utbildningar för operatörer, tekniker och ingenjörer, och support efter införandet. Även kurser i lean produktion och felförebyggande."
 ctaTitle: "Vill du att ditt team ska förstå linjen bättre?"
 ctaText: "Vi anpassar utbildningen efter dina maskiner och din personal."
-review: "sv-native-check-nodig"
 relatedCases:
   - "voedingsindustrie"
   - "altrex"

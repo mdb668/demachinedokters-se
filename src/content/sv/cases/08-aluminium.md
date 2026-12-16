@@ -1,5 +1,4 @@
 ---
-review: "sv-native-check-nodig"
 title: "Aluminiumförpackningar"
 slug: "aluminium"
 subtitle: "Smartare transport gav 40 % högre output"

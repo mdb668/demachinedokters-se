@@ -11,8 +11,7 @@ Besluit Mike, 24-11-2026: de site gaat live op **maskindoktorerna.se** (niet dem
 ## Na livegang nog open
 Actuele lijst: [TODO.md](TODO.md). Kort:
 - Google Search Console en Bing Webmaster Tools (stap 5 hieronder).
-- Allmänna villkor versie 1.0 staat online; nog laten nakijken door een Zweedse jurist.
-- Zweedse teksten laten nakijken door een moedertaalspreker; daarna `review` leegmaken.
+- Allmänna villkor versie 1.1 staat online; nog laten nakijken door een Zweedse jurist.
 - demachinedokters.se en demachinedokters.eu eventueel doorverwijzen naar maskindoktorerna.se (zoals bij stap 4).
 
 ---
@@ -29,7 +28,7 @@ Let op: "besloten" betekent hier niet-vindbaar (noindex, robots.txt, geen links 
 
 ## 1. Inhoud af
 - Alle `[TODO …]` weg: `npm run build && npm run check -- --todos` moet een lege lijst geven (zie TODO.md).
-- Zweedse teksten nagekeken door een moedertaalspreker; daarna `review` leegmaken.
+- [x] Zweedse teksten nagekeken door een moedertaalspreker (gedaan 16-12-2026).
 - Allmänna villkor en integritetspolicy definitief (bedrijfsgegevens, Zweedse jurist).
 - Web3Forms: nieuwe access key op het Zweedse formulieradres, invullen in CMS → Instellingen (beide talen) en een testbericht sturen.
 

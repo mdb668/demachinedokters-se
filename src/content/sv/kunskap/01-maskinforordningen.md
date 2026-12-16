@@ -1,5 +1,4 @@
 ---
-review: "sv-native-check-nodig"
 published: true
 title: "Maskinförordningen 2027: de största skillnaderna mot maskindirektivet"
 slug: "maskinforordningen-2027"

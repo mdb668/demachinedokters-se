@@ -13,7 +13,6 @@ seoTitle: "Robotisering och robotautomation | Maskindoktorerna"
 seoDescription: "Robotar för palletering, stapling och hantering, inpassade i din befintliga linje. Fabrikatsoberoende. Cobotpalleterare från cirka 460 000 kr exkl. moms."
 ctaTitle: "Repetitivt arbete som en robot kan ta över?"
 ctaText: "Vi bedömer ärligt om en robot, en cobot eller en enkel automatisering passar bäst."
-review: "sv-native-check-nodig"
 faq:
   - question: "Vad kostar en palleteringsrobot eller cobot?"
     answer: "För stapling av kartonger levererar vi en nyckelfärdig, TÜV-godkänd cobotpalleterare från cirka 460 000 kr exkl. moms. I grundutförandet installerar vi den med en standardiserad plockposition, och den kan börja köra direkt. Tillval som rullbana eller anpassat gripdon tillkommer. Priset för en specialbyggd robotcell beror på hastighet, vikt och vad som behövs runt omkring. Det kan också skilja en hel del beroende på om robotarmen köps via en återförsäljare eller via vårt nätverk för renoverade robotar."

@@ -1,5 +1,4 @@
 ---
-review: "sv-native-check-nodig"
 title: "Allmänna villkor"
 intro: "Villkor för uppdrag och leveranser från Maskindoktorerna till företag i Sverige."
 seoDescription: "Allmänna villkor för Maskindoktorerna i Sverige: anbud, priser, betalning, leverans, ÄTA-arbeten, garanti och ansvar."
