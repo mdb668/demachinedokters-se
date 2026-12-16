@@ -12,7 +12,6 @@ seoTitle: "Stöd till underhållsavdelningen | Maskindoktorerna"
 seoDescription: "Tillsammans med din underhållsavdelning löser vi envisa fel och utbildar din personal, så att de sedan klarar det själva. Märkesoberoende."
 ctaTitle: "Hinner underhållsavdelningen inte leta upp den verkliga orsaken?"
 ctaText: "Vi går igenom vilka fel du vill bli av med och vad din underhållsavdelning ska klara själv efteråt."
-review: "sv-native-check-nodig"
 faq:
   - question: "Hur länge pågår ett uppdrag?"
     answer: "Minst cirka 300 timmar, till exempel tre dagar i veckan i tre månader. Erfarenheten visar att det krävs för att se verkliga resultat. Oftast förlänger kunderna sedan."

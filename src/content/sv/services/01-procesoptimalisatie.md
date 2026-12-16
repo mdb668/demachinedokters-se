@@ -12,7 +12,6 @@ seoTitle: "Processoptimering & automation | Maskindoktorerna"
 seoDescription: "Få högre OEE (TAK) ur den linje du redan har. Vi hittar flaskhalsarna, förbättrar maskinerna och automatiserar där det lönar sig."
 ctaTitle: "Levererar linjen inte det den borde?"
 ctaText: "Vi tittar tillsammans på var det tar stopp och vad du vinner på att lösa det."
-review: "sv-native-check-nodig"
 relatedCases:
   - "coca-cola"
   - "verpakkingsindustrie"

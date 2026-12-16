@@ -1,5 +1,4 @@
 ---
-review: "sv-native-check-nodig"
 title: "Maskinservice & automation i Örebro län"
 slug: "orebro-lan"
 name: "Örebro län"

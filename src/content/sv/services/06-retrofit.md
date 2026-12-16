@@ -12,7 +12,6 @@ seoTitle: "Retrofit: modernisera äldre maskiner | Maskindoktorerna"
 seoDescription: "Retrofit av befintliga produktionsmaskiner: nytt PLC-styrsystem, drivsystem, givare och säkerhet. Maskinen håller i många år till, utan nyinvestering."
 ctaTitle: "Har du en gammal maskin som slutat fungera?"
 ctaText: "Hör av dig, även om du bara har ett foto eller en film. Vi bollar gärna idéer utan förpliktelser och kommer vid behov ut en dag och reparerar maskinen."
-review: "sv-native-check-nodig"
 faq:
   - question: "Kan jag höra av mig först eller skicka ett foto?"
     answer: "Ja, gärna. Hör av dig även om du inte vet exakt vad som är fel. Skicka gärna ett foto eller en film på maskinen, apparatskåpet eller märkskylten."

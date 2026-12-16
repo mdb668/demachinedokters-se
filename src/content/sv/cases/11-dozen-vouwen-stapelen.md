@@ -1,5 +1,4 @@
 ---
-review: "sv-native-check-nodig"
 title: "Vika och stapla kartonger"
 slug: "dozen-vouwen-stapelen"
 subtitle: "En robot som viker upp, tejpar och staplar fyllda kartonger"

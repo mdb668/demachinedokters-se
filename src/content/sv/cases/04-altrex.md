@@ -1,5 +1,4 @@
 ---
-review: "sv-native-check-nodig"
 title: "Altrex"
 slug: "altrex"
 subtitle: "Snabbare montering utan avkall på säkerheten"

@@ -1,5 +1,4 @@
 ---
-review: "sv-native-check-nodig"
 title: "Integritetspolicy"
 intro: "Så behandlar Maskindoktorerna personuppgifter enligt dataskyddsförordningen (GDPR)."
 seoDescription: "Integritetspolicy för Maskindoktorerna i Sverige: vilka personuppgifter vi behandlar och vilka rättigheter du har enligt GDPR."

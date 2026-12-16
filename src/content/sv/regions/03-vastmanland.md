@@ -1,5 +1,4 @@
 ---
-review: "sv-native-check-nodig"
 title: "Maskinservice & automation i Västmanland"
 slug: "vastmanland"
 name: "Västmanland"

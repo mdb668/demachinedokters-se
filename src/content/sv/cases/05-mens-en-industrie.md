@@ -1,5 +1,4 @@
 ---
-review: "sv-native-check-nodig"
 title: "Människa och industri"
 slug: "mens-en-industrie"
 subtitle: "Teknik som stöttar människor, inte tar över"

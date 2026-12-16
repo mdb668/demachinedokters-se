@@ -20,6 +20,7 @@ De site is live (maskindoktorerna.se). Controle: `npm run build && npm run check
 - [x] Mail: DKIM aan (02-12-2026), DMARC `p=none` met rapporten naar info@; TXT `3|welcome` op www bestond niet meer
 - [x] Allmänna villkor versie 1.0 (sv en en), gebaseerd op NL-voorwaarden, aangepast aan Zweeds recht; geen garantie op reparaties (02-12-2026). Werkafspraak: bij spoedklus vooraf kort bericht met link naar de voorwaarden
 - [x] Allmänna villkor versie 1.1 (sv en en), geldt vanaf 16-12-2026, vervangt versie 1.0
+- [x] Zweedse teksten nagelezen en goedgekeurd door een moedertaalspreker; `review`-markering overal weggehaald. Voortaan geen aparte taalcheck, Freek controleert de technische inhoud (16-12-2026)
 - [x] Sectie Kunskap (`/kunskap/`, `/en/knowledge/`) met het artikel over maskinförordningen 2027 (16-12-2026)
 - [x] S5-case geschrapt (niet nodig, besluit Freek 30-11-2026)
 - [x] Juridische naam blijft "Factory Freaks (enskild firma, Freek Broers)" (`legalName`, Allmänna villkor); naam bij Bolagsverket voorlopig niet wijzigen (besluit Freek 30-11-2026)
@@ -28,7 +29,6 @@ De site is live (maskindoktorerna.se). Controle: `npm run build && npm run check
 - [ ] Freek: verificatievideo Google Bedrijfsprofiel.
 
 ## Nog te doen
-- [ ] Zweedse teksten laten nakijken door een moedertaalspreker; daarna `review` leegmaken (64 bestanden).
 - [ ] Allmänna villkor: laten nakijken door een Zweedse jurist (versie 1.1 staat online sinds 16-12-2026).
 - [ ] Overeenkomst voor freelancers en het NL-team als onderaannemer: zelfde afspraken als richting klant (aansprakelijkheid, verzekering, garantie, geheimhouding).
 - [ ] Verzekering nakijken: aansprakelijkheid incl. schade aan het object waaraan gewerkt wordt en zuivere vermogensschade (productieverlies).

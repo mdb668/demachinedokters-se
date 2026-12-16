@@ -31,7 +31,7 @@ slug:
 # ───────────── Herbruikbare velden ─────────────
 # (Sveltia meldt in de console dat "x-fields" onbekend is; dat is onschuldig, het is alleen een opslagplek voor de veldlijsten.)
 x-fields:
-  review: &review { name: review, label: "Controle-markering", widget: string, required: false, hint: "Staat op 'sv-native-check-nodig' zolang een Zweedse moedertaalspreker de tekst nog niet heeft nagekeken. Maak leeg als de tekst is goedgekeurd." }
+  review: &review { name: review, label: "Controle-markering", widget: string, required: false, hint: "Optioneel. Niet meer nodig: er is geen aparte taalcheck meer, mag leeg blijven." }
   links: &links
     - { name: label, label: "Tekst", widget: string }
     - { name: href, label: "Link", widget: string }
