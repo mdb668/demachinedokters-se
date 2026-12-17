@@ -16,7 +16,7 @@ Do you have a machine that keeps playing up, a line that does not reach its capa
 - **Downtime and recurring faults.** We find the root cause instead of patching things up. Read more about [fault analysis](/en/services/maintenance-fault-analysis/).
 - **Ageing machines.** New controls and modern components in a machine that is still mechanically sound. Read more about [retrofit](/en/services/retrofit/).
 - **Automation.** From a simple automation step to a complete robot cell. Read more about [robotics](/en/services/robotics/).
-- **CE marking and machine safety.** Risk assessment and documentation ahead of the Machinery Regulation (EU) 2023/1230, which applies from 20 January 2027. Read more about [CE marking](/en/services/ce-marking-machine-safety/).
+- **CE marking and machine safety.** Risk assessment and documentation ahead of the [Machinery Regulation (EU) 2023/1230](/en/knowledge/machinery-regulation-2027/), which applies from 20 January 2027. Read more about [CE marking](/en/services/ce-marking-machine-safety/).
 
 ## Your contact in Västmanland
 
