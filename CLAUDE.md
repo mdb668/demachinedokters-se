@@ -26,7 +26,7 @@ Eén waarde: `PREVIEW` in [site.config.mjs](site.config.mjs).
 - In templates altijd logische paden gebruiken (`/kontakt/`, `/images/…`); volledige URL's via `abs()`.
 
 ## Inhoudsregels
-- Zweedse bestanden hebben `review: "sv-native-check-nodig"` tot een moedertaalspreker ze heeft nagekeken.
+- Geen aparte taalcheck meer: de Zweedse teksten zijn door een moedertaalspreker goedgekeurd (16-12-2026) en Freek controleert de technische inhoud zelf (besluit Freek). Nieuwe bestanden krijgen geen `review`-markering; het veld bestaat nog als optioneel veld in schema en CMS.
 - Merknaam op deze site is **Maskindoktorerna** (Zweeds en Engels, besluit Mike 25-11-2026), geleid door Freek. "De Machinedokters" alleen nog waar het over het Nederlandse moederbedrijf of het Nederlandse team gaat.
 - De Zweedse vestiging is onderdeel van het Nederlandse moederbedrijf: veld `parentCompany` in de instellingen, getoond in de footer en op Företagsuppgifter met een link naar demachinedokters.nl.
 - Niets verzinnen: geen cases, cijfers, klantnamen, reviews, certificeringen, reactietijden of prijzen die niet van Mike of Freek komen. Ontbrekende inhoud = `[TODO FREEK: …]`.

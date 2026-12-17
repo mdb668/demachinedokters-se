@@ -1,5 +1,4 @@
 {
-  "review": "sv-native-check-nodig",
   "siteName": "Maskindoktorerna",
   "logo": "/images/logo-maskindoktorerna.png",
   "logoIcon": "/images/logo-icoon.png",
@@ -75,6 +74,10 @@
     {
       "label": "Vanliga frågor",
       "href": "/vanliga-fragor/"
+    },
+    {
+      "label": "Kunskap",
+      "href": "/kunskap/"
     },
     {
       "label": "Kontakt",

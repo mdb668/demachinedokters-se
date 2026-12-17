@@ -1,5 +1,4 @@
 ---
-review: "sv-native-check-nodig"
 title: "Förpackningsindustri"
 slug: "verpakkingsindustrie"
 subtitle: "Från ologisk U-form till skalbar produktionslinje"

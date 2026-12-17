@@ -128,6 +128,21 @@ function forLang(lang: string) {
       loader: glob({ pattern: '*.md', base: dir('faq') }),
       schema: z.object({ review, question: z.string(), order: z.number().default(0) }),
     }),
+    [`kunskap_${lang}`]: defineCollection({
+      loader: glob({ pattern: '*.md', base: dir('kunskap') }),
+      schema: z.object({
+        review,
+        title: z.string(),
+        slug: z.string(),
+        seoTitle: z.string().optional(),
+        seoDescription: z.string(),
+        intro: z.string(),
+        /** Eerste publicatie; leeg = gelijk aan `updated`. */
+        datePublished: z.coerce.date().optional(),
+        updated: z.coerce.date(),
+        published: z.boolean().default(false),
+      }),
+    }),
     [`legal_${lang}`]: defineCollection({
       loader: glob({ pattern: '*.md', base: dir('legal') }),
       schema: z.object({

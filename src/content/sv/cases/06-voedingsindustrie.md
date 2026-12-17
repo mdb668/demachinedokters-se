@@ -1,5 +1,4 @@
 ---
-review: "sv-native-check-nodig"
 title: "Livsmedelsindustrin"
 slug: "voedingsindustrie"
 subtitle: "Effektivare förpackning med mindre spill"

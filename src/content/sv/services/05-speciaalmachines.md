@@ -13,7 +13,6 @@ seoTitle: "Specialmaskiner på beställning | Maskindoktorerna"
 seoDescription: "Behöver du en specialmaskin? Vi konstruerar, bygger och CE-märker den själva, anpassad efter din produkt och din befintliga linje."
 ctaTitle: "Har du en idé till en maskin?"
 ctaText: "Hör av dig. Vi hjälper dig att bedöma genomförbarhet, investering och återbetalningstid."
-review: "sv-native-check-nodig"
 faq:
   - question: "Vad kostar en specialmaskin?"
     answer: "Våra projekt ligger mellan cirka 65 000 kr och 4,5 miljoner kr exkl. moms. En enkel automatisering av ett enda moment börjar runt 65 000 kr och kostar betydligt mindre än en komplett linje eller flera maskiner. Vad det blir för dig beror på antalet moment, hastigheten, produktvariationen och hur mycket flexibilitet du behöver."

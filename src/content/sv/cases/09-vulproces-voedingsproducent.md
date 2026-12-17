@@ -1,5 +1,4 @@
 ---
-review: "sv-native-check-nodig"
 title: "Livsmedelsproducent"
 slug: "vulproces-voedingsproducent"
 subtitle: "3 heltidstjänster sparade med en pålitlig fyllningsprocess"

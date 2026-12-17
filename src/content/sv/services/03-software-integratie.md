@@ -12,7 +12,6 @@ seoTitle: "Mjukvara och systemintegration | Maskindoktorerna"
 seoDescription: "Få maskiner av olika fabrikat att samverka: PLC-program, sensorer, dashboards och insyn i OEE (TAK). Få ut mer av den hårdvara du redan har."
 ctaTitle: "Maskiner som inte pratar med varandra?"
 ctaText: "Berätta vilka system du vill koppla ihop, så resonerar vi tillsammans om hur det kan lösas."
-review: "sv-native-check-nodig"
 relatedCases:
   - "toeleverancier-unilever"
   - "mens-en-industrie"

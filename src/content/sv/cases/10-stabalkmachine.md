@@ -1,5 +1,4 @@
 ---
-review: "sv-native-check-nodig"
 title: "Maskin för stabiliseringsbalkar ST-01"
 slug: "stabalkmachine"
 subtitle: "Rätt fördelning mellan människa och maskin"

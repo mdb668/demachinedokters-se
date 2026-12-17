@@ -1,5 +1,4 @@
 ---
-review: "sv-native-check-nodig"
 title: "Coca-Cola"
 slug: "coca-cola"
 subtitle: "Omställningstiden från 3 till 1 timme på flera höghastighetslinjer för burkar"

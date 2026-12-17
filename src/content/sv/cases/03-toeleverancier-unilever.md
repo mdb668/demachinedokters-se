@@ -1,5 +1,4 @@
 ---
-review: "sv-native-check-nodig"
 title: "Underleverantör till Unilever"
 slug: "toeleverancier-unilever"
 subtitle: "Från brandsläckning till 30 % mindre stillestånd"

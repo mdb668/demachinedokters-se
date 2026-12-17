@@ -60,9 +60,9 @@ Deze teksten komen van de Nederlandse site. Pas ze aan of haal ze weg als ze in 
 - **Stöd till underhållsavdelningen**: een traject van "minimaal zo'n 300 uur, drie dagen per week gedurende drie maanden".
 - **Veelgestelde vragen 19**: "10 tot 50% betere uptime".
 
-## 4. Zweedse taalcheck
+## 4. Zweedse teksten
 
-Alle Zweedse teksten zijn concepten, geschreven door AI. Bovenaan elke Zweedse pagina staat in het CMS het veld **Controle-markering** met de waarde `sv-native-check-nodig`. Laat de tekst nakijken door een Zweedse moedertaalspreker (of doe het zelf), verbeter wat nodig is en **maak dat veld daarna leeg**. Zo zie je wat al is goedgekeurd.
+De Zweedse teksten zijn nagelezen en goedgekeurd door een Zweedse moedertaalspreker (16-12-2026). Een aparte taalcheck is niet meer nodig: je controleert zelf de technische inhoud van nieuwe of gewijzigde teksten. Het veld **Controle-markering** in het CMS mag leeg blijven.
 
 ## 5. Regels voor de inhoud
 
@@ -83,6 +83,6 @@ Claude leest automatisch `CLAUDE.md` in deze repository. Daarin staan de afsprak
 
 ## 7. Live
 
-De site is live gezet door Mike (24-11-2026). Wat er nog openstaat (contactformulier, allmänna villkor, nakijken door een Zweedse moedertaalspreker) staat in [LIVEGANG.md](LIVEGANG.md) en [TODO.md](TODO.md).
+De site is live gezet door Mike (24-11-2026). Wat er nog openstaat (onder andere de allmänna villkor) staat in [LIVEGANG.md](LIVEGANG.md) en [TODO.md](TODO.md).
 
 Vragen over de techniek? Laat Mike een Claude-sessie op deze repository starten.
