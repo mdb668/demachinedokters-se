@@ -4,13 +4,13 @@
     "poster": "/images/fotos/hero-poster.jpg",
     "videoMobile": "/video/hero-mobiel.mp4",
     "title": "Maskindoktorerna",
-    "kicker": "Maskinservice & automation för tillverkningsindustrin",
+    "kicker": "Maskinservice, reparation & automation för tillverkningsindustrin",
     "subtitle": "Snabbare. Bättre. Framåt.",
-    "lead": "Processoptimering, felanalys, retrofit, robotisering, specialmaskiner och CE-märkning för befintliga och nya produktionslinjer. För fabriker i Örebro län, Värmland och Västmanland."
+    "lead": "Vi reparerar, anpassar och förbättrar produktionsmaskinerna du redan har. Även när tillverkaren är borta eller dokumentationen saknas. För fabriker i Örebro län, Värmland och Västmanland."
   },
   "intro": {
     "line1": "Full fart på din produktion: varför köpa nya maskiner när du kan få de befintliga att gå bättre?",
-    "line2": "En optimerad fabrik: högre OEE, mindre personalberoende och bättre lönsamhet.",
+    "line2": "Först får vi igång maskinen, sedan gör vi den bättre. Räcker den ändå inte till bygger vi en ny som passar din linje.",
     "quote": "\"Andra ser ett problem, vi ser en utmaning. Det löser vi.\"",
     "button1Label": "Boka ett förutsättningslöst samtal",
     "button1Link": "/kontakt/",
@@ -39,6 +39,12 @@
     "intro": "Alla fabriker drabbas ibland av krämpor: maskiner som presterar sämre, linjer som stannar eller processer som går trögt. Vi ställer rätt diagnos och ser till att behandlingen håller. Några typiska besvär som vi brukar kallas in för:",
     "quote": "\"Envis maskin? Perfekt. Det är vår specialitet.\"",
     "items": [
+      {
+        "title": "Maskinen som ingen annan tar i",
+        "text": "Tillverkaren finns inte längre, eller vill inte göra ändringen du behöver. Manualen är borta och ingen vet riktigt hur styrningen fungerar. Vi tar oss an den ändå, från reparation till ombyggnad. Läs mer om [reparation och anpassning](/tjanster/reparation-av-maskiner/).",
+        "image": "/images/fotos/ce-kontroll.jpg",
+        "imageAlt": "Montör inspekterar maskindelar i en industrimiljö."
+      },
       {
         "title": "Ineffektiv produktionsprocess",
         "text": "Maskinerna går under sin kapacitet och produktionen per timme är lägre än den borde vara. Hos vår kund Coca-Cola optimerade vi burkprocessen, och den nya linjen går nu 30 % snabbare.",

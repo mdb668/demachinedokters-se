@@ -94,4 +94,4 @@ On average it takes about six months from the first visit to a running machine. 
 
 ## Rebuilding and relocating, even without drawings
 
-Not every project starts from a blank sheet. We often rebuild, relocate machines or modify existing installations that we were not involved in from the drawing stage. Often not everything is documented, so we solve problems as we find them, on the shop floor.
+Not every project starts from a blank sheet. We often rebuild, relocate machines or modify existing installations that we were not involved in from the drawing stage. Often not everything is documented, so we solve problems as we find them, on the shop floor. Read more about [repair and modification of existing machines](/en/services/machine-repair/).

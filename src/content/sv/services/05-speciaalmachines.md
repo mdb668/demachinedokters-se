@@ -94,4 +94,4 @@ I genomsnitt tar det cirka sex månader från första besöket till en maskin so
 
 ## Ombyggnad och flytt, även utan ritningar
 
-Alla projekt börjar inte med ett blankt papper. Ofta bygger vi om, flyttar maskiner eller anpassar befintliga anläggningar som vi inte själva har konstruerat. Då är inte allt dokumenterat, och det vi stöter på löser vi under arbetets gång, ute på golvet.
+Alla projekt börjar inte med ett blankt papper. Ofta bygger vi om, flyttar maskiner eller anpassar befintliga anläggningar som vi inte själva har konstruerat. Då är inte allt dokumenterat, och det vi stöter på löser vi under arbetets gång, ute på golvet. Läs mer om [reparation och anpassning av befintliga maskiner](/tjanster/reparation-av-maskiner/).

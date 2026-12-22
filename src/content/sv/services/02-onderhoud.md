@@ -38,6 +38,8 @@ relatedCases:
 
 När något går fel vill vi lösa det så att det inte kommer tillbaka. Med en felanalys hittar vi den verkliga orsaken. Vi kan både mekanik och styrteknik, så vi kan åtgärda felet där det faktiskt sitter.
 
+Står maskinen still just nu? Då reparerar vi först och analyserar sedan. Läs mer om [reparation av maskiner](/tjanster/reparation-av-maskiner/).
+
 ## Känner du igen det här?
 
 - Samma fel kommer tillbaka varje vecka, alltid på samma ställe.

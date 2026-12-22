@@ -10,15 +10,13 @@ order: 6
 slug: "retrofit"
 seoTitle: "Retrofit: modernisera äldre maskiner | Maskindoktorerna"
 seoDescription: "Retrofit av befintliga produktionsmaskiner: nytt PLC-styrsystem, drivsystem, givare och säkerhet. Maskinen håller i många år till, utan nyinvestering."
-ctaTitle: "Har du en gammal maskin som slutat fungera?"
-ctaText: "Hör av dig, även om du bara har ett foto eller en film. Vi bollar gärna idéer utan förpliktelser och kommer vid behov ut en dag och reparerar maskinen."
+ctaTitle: "Har du en maskin med föråldrat styrsystem?"
+ctaText: "Hör av dig, även om du bara har ett foto eller en film. Vi bollar gärna idéer utan förpliktelser."
 faq:
   - question: "Kan jag höra av mig först eller skicka ett foto?"
     answer: "Ja, gärna. Hör av dig även om du inte vet exakt vad som är fel. Skicka gärna ett foto eller en film på maskinen, apparatskåpet eller märkskylten."
   - question: "Min gamla maskin fungerar inte längre. Kan ni laga den eller byta styrsystemet?"
-    answer: "Ja. Först kommer vi ut en dag och reparerar maskinen. Räcker inte dagen kartlägger vi allt som behöver göras. Sedan får du en plan och en offert, till exempel för ett nytt styrsystem eller en komplett retrofit, normalt inom en vecka efter besöket."
-  - question: "Måste jag betala för den första dagen?"
-    answer: "Ja, reparationsdagen betalar du för. Väljer du sedan en större uppgradering eller retrofit hos oss, drar vi av kostnaden för den dagen i offerten."
+    answer: "Ja, vi gör båda. Vi börjar med att reparera maskinen. Räcker inte det får du en plan och en offert, till exempel för ett nytt styrsystem eller en komplett retrofit."
   - question: "När lönar sig retrofit jämfört med en ny maskin?"
     answer: "När maskinen mekaniskt fortfarande är bra, men styrsystemet, drivsystemen eller säkerheten är föråldrade. Då behåller du det som är bra och förnyar det som har halkat efter, till en bråkdel av priset för en ny maskin."
   - question: "Arbetar ni med maskiner av alla fabrikat?"
@@ -37,15 +35,8 @@ Vid en retrofit behåller vi det som är bra och förnyar det som har halkat eft
 
 Vi planerar en retrofit så att produktionen påverkas så lite som möjligt. Vi förbereder och testar utanför linjen, bygger om under ett planerat stopp och startar upp direkt efteråt med vårt team på plats. Maskinen håller sedan i många år till, med samma tillförlitlighet och data som en ny, till en bråkdel av priset.
 
-## Står den gamla maskinen still? Börja med en dags reparation
+## Står den gamla maskinen still?
 
-Vi får ofta frågan: *"Min maskin fungerar inte längre, kan ni laga den eller byta styrsystemet?"* Oftast gäller det en äldre maskin. Så här går vi till väga:
-
-1. **Hör av dig.** Det gör inget om du inte vet vad som är fel. Ett foto eller en film på maskinen, apparatskåpet eller märkskylten räcker för att komma igång. Vi bollar idéer utan förpliktelser. [Kontakta oss](/kontakt/).
-2. **En dag på plats.** Vi kommer ut och reparerar maskinen.
-3. **Räcker inte dagen, kartlägger vi allt.** Vi går igenom vad som behöver göras.
-4. **En plan och en offert.** För en riktad reparation, ett nytt styrsystem eller en komplett retrofit. Planen och offerten får du normalt inom en vecka efter besöket.
-
-Reparationsdagen betalar du för. Väljer du sedan en större uppgradering hos oss, **drar vi av den dagen i offerten**.
+Då börjar vi med en dag på plats och reparerar den. Väljer du sedan en retrofit hos oss drar vi av den dagen i offerten. Så går det till: [reparation av produktionsmaskiner](/tjanster/reparation-av-maskiner/).
 
 Läs mer: [Maskinförordningen 2027, de största skillnaderna](/kunskap/maskinforordningen-2027/)
