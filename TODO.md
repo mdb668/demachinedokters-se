@@ -22,6 +22,7 @@ De site is live (maskindoktorerna.se). Controle: `npm run build && npm run check
 - [x] Allmänna villkor versie 1.1 (sv en en), geldt vanaf 16-12-2026, vervangt versie 1.0
 - [x] Zweedse teksten nagelezen en goedgekeurd door een moedertaalspreker; `review`-markering overal weggehaald. Voortaan geen aparte taalcheck, Freek controleert de technische inhoud (16-12-2026)
 - [x] Sectie Kunskap (`/kunskap/`, `/en/knowledge/`) met het artikel over maskinförordningen 2027 (16-12-2026)
+- [x] Dienstpagina reparatie en aanpassing (`/tjanster/reparation-av-maskiner/`, `/en/services/machine-repair/`); propositie "repareren, aanpassen, verbeteren" op homepage, regio's en verwante diensten; de uitleg over de reparatiedag staat nu op die pagina in plaats van op retrofit (22-12-2026)
 - [x] S5-case geschrapt (niet nodig, besluit Freek 30-11-2026)
 - [x] Juridische naam blijft "Factory Freaks (enskild firma, Freek Broers)" (`legalName`, Allmänna villkor); naam bij Bolagsverket voorlopig niet wijzigen (besluit Freek 30-11-2026)
 

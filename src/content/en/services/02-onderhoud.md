@@ -38,6 +38,8 @@ relatedCases:
 
 When something goes wrong, we fix it so it stays fixed. A fault analysis finds the real cause. Because we know both mechanics and control engineering, we can fix the fault and stop it coming back.
 
+Is the machine at a standstill right now? Then we repair first and analyse afterwards. Read more about [machine repair](/en/services/machine-repair/).
+
 ## Does this sound familiar?
 
 - The same fault returns every week, always in the same place.

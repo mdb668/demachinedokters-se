@@ -7,11 +7,16 @@
   "phoneLink": "tel:+46706100591",
   "formKey": "e5a21279-7b01-4bae-a76c-bd0e7b0a4382",
   "formBlacklist": "seo, backlink, backlinks, linkbuilding, link building, guest post, crypto, bitcoin, casino, viagra, forex, porn, google ranking, first page of google, web design services, website redesign, virtual assistant, outsourcing services, telegram",
-  "socials": [{ "platform": "linkedin", "url": "https://www.linkedin.com/company/maskindoktorerna/" }],
+  "socials": [
+    {
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/company/maskindoktorerna/"
+    }
+  ],
   "logoSubtitle": "Maskinservice & automation",
   "tagline": "Snabbare. Bättre. Framåt.",
-  "seoTitle": "Maskindoktorerna | Maskinservice & automation i Mellansverige",
-  "seoDescription": "Processoptimering, felanalys, retrofit, robotisering, specialmaskiner och CE-märkning för fabriker i Örebro län, Värmland och Västmanland.",
+  "seoTitle": "Maskinservice, reparation & automation | Maskindoktorerna",
+  "seoDescription": "Vi reparerar, anpassar och förbättrar befintliga produktionsmaskiner, även utan tillverkare eller dokumentation. Örebro län, Värmland och Västmanland.",
   "phone": "+46 70 610 05 91",
   "email": "info@maskindoktorerna.se",
   "addressLine1": "Kärvingeborn 11",
@@ -40,6 +45,10 @@
     {
       "label": "Tjänster",
       "href": "/tjanster/"
+    },
+    {
+      "label": "Reparation",
+      "href": "/tjanster/reparation-av-maskiner/"
     },
     {
       "label": "CE-märkning",
@@ -85,6 +94,10 @@
     }
   ],
   "footerServices": [
+    {
+      "label": "Reparation",
+      "href": "/tjanster/reparation-av-maskiner/"
+    },
     {
       "label": "CE-märkning & maskinsäkerhet",
       "href": "/tjanster/ce-markning-maskinsakerhet/"

@@ -13,6 +13,7 @@ Do you have a machine that keeps playing up, a line that does not reach its capa
 
 ## What we help with
 
+- **Repair and modification.** Even when the manufacturer is gone, will not make the change or the documentation is missing. Read more about [machine repair](/en/services/machine-repair/).
 - **Downtime and recurring faults.** We find the root cause instead of patching things up. Read more about [fault analysis](/en/services/maintenance-fault-analysis/).
 - **Ageing machines.** New controls and modern components in a machine that is still mechanically sound. Read more about [retrofit](/en/services/retrofit/).
 - **Automation.** From a simple automation step to a complete robot cell. Read more about [robotics](/en/services/robotics/).

@@ -13,6 +13,7 @@ Har du en maskin som krånglar, en linje som inte når sin kapacitet eller en ä
 
 ## Det här hjälper vi till med
 
+- **Reparation och anpassning.** Även när tillverkaren inte längre finns, inte gör ändringen eller när dokumentationen saknas. Läs mer om [reparation av maskiner](/tjanster/reparation-av-maskiner/).
 - **Driftstopp och återkommande fel.** Vi letar upp grundorsaken i stället för att lappa och laga. Läs mer om [felanalys](/tjanster/underhall-felsokning/).
 - **Äldre maskiner.** Ny styrning och moderna komponenter i en maskin som mekaniskt fortfarande håller. Läs mer om [retrofit](/tjanster/retrofit/).
 - **Automation.** Från en enkel automatisering till en komplett robotcell. Läs mer om [robotisering](/tjanster/robotisering/).
