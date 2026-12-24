@@ -28,7 +28,7 @@ Eén waarde: `PREVIEW` in [site.config.mjs](site.config.mjs).
 ## Inhoudsregels
 - Geen aparte taalcheck meer: de Zweedse teksten zijn door een moedertaalspreker goedgekeurd (16-12-2026) en Freek controleert de technische inhoud zelf (besluit Freek). Nieuwe bestanden krijgen geen `review`-markering; het veld bestaat nog als optioneel veld in schema en CMS.
 - Merknaam op deze site is **Maskindoktorerna** (Zweeds en Engels, besluit Mike 25-11-2026), geleid door Freek. "De Machinedokters" alleen nog waar het over het Nederlandse moederbedrijf of het Nederlandse team gaat.
-- De Zweedse vestiging is onderdeel van het Nederlandse moederbedrijf: veld `parentCompany` in de instellingen, getoond in de footer en op Företagsuppgifter met een link naar demachinedokters.nl.
+- De Zweedse vestiging is onderdeel van het Nederlandse moederbedrijf: veld `parentCompany` in de instellingen, getoond in de footer en op Företagsuppgifter met een link naar demachinedokters.nl. Geen juridische entiteit (zoals MDB B.V.) in die zin noemen: "en del av De Machinedokters i Nederländerna" is genoeg (voorstel Freek, 26-11-2026).
 - Niets verzinnen: geen cases, cijfers, klantnamen, reviews, certificeringen, reactietijden of prijzen die niet van Mike of Freek komen. Ontbrekende inhoud = `[TODO FREEK: …]`.
 - Niet op deze site: NEN 3140/1010, een klantlogowand, Nederlandse reviews, vacatures, Reboow, Alphen of Noord-Brabant.
 - De Nederlandse cases staan er wel op, met klantnaam en cijfers (besluit Mike, 19-11-2026). Teamindeling: Team Sverige (Freek), Team Nederländerna (Mike, Ewan, Ymke).
