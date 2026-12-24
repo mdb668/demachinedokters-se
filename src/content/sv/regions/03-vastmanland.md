@@ -17,7 +17,7 @@ Har du en maskin som krånglar, en linje som inte når sin kapacitet eller en ä
 - **Driftstopp och återkommande fel.** Vi letar upp grundorsaken i stället för att lappa och laga. Läs mer om [felanalys](/tjanster/underhall-felsokning/).
 - **Äldre maskiner.** Ny styrning och moderna komponenter i en maskin som mekaniskt fortfarande håller. Läs mer om [retrofit](/tjanster/retrofit/).
 - **Automation.** Från en enkel automatisering till en komplett robotcell. Läs mer om [robotisering](/tjanster/robotisering/).
-- **CE-märkning och maskinsäkerhet.** Riskbedömning och dokumentation inför maskinförordningen (EU) 2023/1230, som tillämpas från den 20 januari 2027. Läs mer om [CE-märkning](/tjanster/ce-markning-maskinsakerhet/).
+- **CE-märkning och maskinsäkerhet.** Riskbedömning och dokumentation inför [maskinförordningen (EU) 2023/1230](/kunskap/maskinforordningen-2027/), som tillämpas från den 20 januari 2027. Läs mer om [CE-märkning](/tjanster/ce-markning-maskinsakerhet/).
 
 ## Din kontakt i Västmanland
 

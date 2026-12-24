@@ -2,7 +2,7 @@
 published: true
 title: "Machinery Regulation 2027: the main differences from the Machinery Directive"
 slug: "machinery-regulation-2027"
-seoTitle: "Machinery Regulation 2027: differences from the Machinery Directive | Maskindoktorerna"
+seoTitle: "Machinery Regulation 2027: differences from the Directive"
 seoDescription: "On 20 January 2027 the Machinery Regulation (EU) 2023/1230 replaces the Machinery Directive. These are the main differences: software, cybersecurity, AI, substantial modification and digital instructions."
 intro: "**On 20 January 2027 the Machinery Directive 2006/42/EC is replaced by the Machinery Regulation (EU) 2023/1230.** The regulation applies directly throughout the EU. The biggest changes concern software, cybersecurity, AI and what happens when you modify a machine. Machines already in use do not need to be CE marked again, as long as they are not substantially modified."
 datePublished: 2026-12-16

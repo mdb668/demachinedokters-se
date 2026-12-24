@@ -2,7 +2,7 @@
 published: true
 title: "Maskinförordningen 2027: de största skillnaderna mot maskindirektivet"
 slug: "maskinforordningen-2027"
-seoTitle: "Maskinförordningen 2027: skillnader mot maskindirektivet | Maskindoktorerna"
+seoTitle: "Maskinförordningen 2027: skillnader mot maskindirektivet"
 seoDescription: "Den 20 januari 2027 ersätter maskinförordningen (EU) 2023/1230 maskindirektivet. Här är de största skillnaderna: mjukvara, cybersäkerhet, AI, väsentlig ändring och digitala instruktioner."
 intro: "**Den 20 januari 2027 ersätts maskindirektivet 2006/42/EG av maskinförordningen (EU) 2023/1230.** Förordningen gäller direkt i hela EU. De största nyheterna gäller mjukvara, cybersäkerhet, AI och vad som händer när du bygger om en maskin. Maskiner som redan är i bruk behöver inte CE-märkas på nytt, så länge de inte ändras väsentligt."
 datePublished: 2026-12-16
