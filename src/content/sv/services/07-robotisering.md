@@ -36,7 +36,7 @@ relatedCases:
   - "stabalkmachine"
 ---
 
-Det är ont om personal, och repetitivt arbete är tungt, enformigt och lätt att göra fel i. Just sådant arbete gör en robot bättre. Vi robotiserar moment som **palletering och stapling**, **resning och förslutning av kartonger**, **förpackning**, **hantering mellan maskiner** och delar av **monteringen**, och passar in dem i den linje du redan har.
+Det är ont om personal, och repetitivt arbete är tungt, enformigt och lätt att göra fel i. Just sådant arbete gör en robot bättre. Vi robotiserar moment som **palletering och stapling**, **resning och förslutning av kartonger**, **förpackning**, **[hantering mellan maskiner](/tjanster/maskinbetjaning/)** och delar av **monteringen**, och passar in dem i den linje du redan har.
 
 Vi är starkast i specialfallen: där en standardlösning inte passar, där ny teknik behövs eller där det krävs verklig kreativitet. Inte billigast, men roligast.
 

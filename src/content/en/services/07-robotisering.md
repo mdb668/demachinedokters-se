@@ -36,7 +36,7 @@ relatedCases:
   - "stabalkmachine"
 ---
 
-Staff are scarce and repetitive work is heavy, dull and error-prone. Exactly the kind of work a robot does better. We automate operations such as **palletising and stacking**, **erecting and sealing boxes**, **packing**, **handling between machines** and parts of the **assembly**, and fit them into the line you already have.
+Staff are scarce and repetitive work is heavy, dull and error-prone. Exactly the kind of work a robot does better. We automate operations such as **palletising and stacking**, **erecting and sealing boxes**, **packing**, **[handling between machines](/en/services/machine-tending/)** and parts of the **assembly**, and fit them into the line you already have.
 
 We are at our best in the special cases: where a standard solution does not fit, where new techniques are needed or where real creativity is called for. Not the cheapest, but the most fun.
 
